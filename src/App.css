@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: navy;
+  color: white;
+}
+
+.app {
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.filters {
+  margin-bottom: 20px;
+}
+
+.filters select {
+  margin-right: 10px;
+  padding: 6px;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-item {
+  background-color: #001f4d;
+  padding: 15px;
+  border: 1px solid white;
+}
+
+.task-actions {
+  margin-top: 10px;
+}
+
+.task-actions select,
+.task-actions button {
+  margin-right: 10px;
+  padding: 6px;
+}
+
+button {
+  cursor: pointer;
+}
